@@ -10,9 +10,8 @@
 library(rgbif)
 library(httr)
 
-#GBIF user information - I KNOW I NEED TO TAKE THIS OUT B4 PUSH
+#GBIF user information
 user <- "vklawender"
-pwd <- "Irish2026"
 email <- "vklawender@gmail.com"
 
 x <- name_backbone("Odonata")
